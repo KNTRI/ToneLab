@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fbfaf4">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>字組 トーン研究室｜AAに光と影をつける無料ツール</title>
+<meta name="description" content="AAを貼り付けて、光とトーンをドラッグ。陰影をつけたAAを文字のままコピーできます。ブラウザ版とダウンロード版を無料で公開。">
+<link rel="canonical" href="https://kntri.github.io/ToneLab/">
+<meta property="og:url" content="https://kntri.github.io/ToneLab/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="字組 トーン研究室">
+<meta property="og:title" content="いつものAAに、光と影を。｜字組 トーン研究室">
+<meta property="og:description" content="光とトーンをドラッグして、仕上がりを文字のままコピー。星見ねこで試してみよう。">
+<meta property="og:image" content="https://kntri.github.io/ToneLab/assets/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="字組 トーン研究室と、斜線で陰影をつけた星見ねこのAA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/site.css">
+<script defer src="./assets/sample.js"></script>
+<script defer src="./assets/desk.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></symbol>
+ <symbol id="move" viewBox="0 0 24 24"><path d="M2 12h20m-10-10v20m-3.5-16.5L12 2l3.5 3.5M8.5 18.5 12 22l3.5-3.5m-10-10L2 12l3.5 3.5m13-7L22 12l-3.5 3.5"/></symbol>
+ <symbol id="undo" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1.9 8M4 4v6h6"/></symbol>
+ <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1A11 11 0 0 0 8.52 22.44c.55.1.75-.24.75-.54v-2.1c-3.04.66-3.68-1.3-3.68-1.3-.5-1.25-1.22-1.58-1.22-1.58-.99-.68.07-.67.07-.67 1.1.08 1.68 1.13 1.68 1.13.99 1.68 2.58 1.2 3.2.91.1-.71.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.44A4.3 4.3 0 0 1 6.2 8.4c-.12-.28-.48-1.4.1-2.93 0 0 .91-.3 3.02 1.12a10.44 10.44 0 0 1 5.5 0c2.09-1.42 3-1.12 3-1.12.6 1.52.23 2.65.11 2.93a4.2 4.2 0 0 1 1.13 2.96c0 4.24-2.57 5.16-5.01 5.44.39.34.74 1 .74 2.03v3.08c0 .3.2.64.76.53A11 11 0 0 0 12 1Z"/></symbol>
+</svg>
+<header id="top">
+ <div class="wrap nav">
+  <a class="brand" href="./"><img src="./assets/logo.svg" width="39" height="39" alt=""><b>字組</b><span>トーン研究室</span></a>
+  <nav aria-label="メイン"><a href="#guide">使い方</a><a href="#faq">よくある質問</a><a href="#release">更新履歴</a><a class="git" href="https://github.com/KNTRI/ToneLab" aria-label="GitHub リポジトリ"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></nav>
+ </div>
+</header>
+<main id="main">
+ <section class="intro" aria-label="字組 トーン研究室">
+  <div class="wrap hero">
+   <div class="lead">
+    <div class="kicker"><span>v0.84</span>無料のAA編集ツール</div>
+    <h1>いつものAAに、<br><em>光<svg viewBox="0 0 80 75" aria-hidden="true"><path d="M9 42 1 40M16 29 5 20M26 20 22 7"/></svg></em>と<em>影</em>を。</h1>
+    <p>光とトーンをドラッグして、陰影を調整。<br>仕上がったAAは文字のまま、<br class="small">スレに貼り付けられます。</p>
+    <div class="actions">
+     <a class="btn main" href="./app/index.html">ブラウザで使う<svg aria-hidden="true"><use href="#arr"/></svg></a>
+     <a class="btn minor" href="https://github.com/KNTRI/ToneLab/releases/latest/download/Jigumi_ToneLab.zip"><svg aria-hidden="true"><use href="#down"/></svg>ZIPをダウンロード</a>
+    </div>
+    <p class="micro">インストール不要<span>PC版 Chrome・Edge 推奨</span></p>
+   </div>
+   <div class="lab" aria-label="星見ねこのAAでお試し">
+    <div class="labtop">
+     <span class="stamp">星見ねこ</span>
+     <button type="button" id="reset" class="quiet" hidden><svg aria-hidden="true"><use href="#undo"/></svg>リセット</button>
+    </div>
+    <div id="stage">
+     <img src="./assets/cat.png" width="489" height="522" alt="光を左耳に当て、右頬とマフラーに斜線のトーンを加えた猫のAA" id="still">
+     <canvas width="489" height="522" id="cat" role="img" aria-label="配置に応じて文字の陰影が変わる星見ねこのAA" hidden></canvas>
+     <div class="pins" hidden>
+      <button type="button" id="light" class="pin" aria-label="光の位置" aria-describedby="how" title="ドラッグまたは矢印キーで光を移動"><svg aria-hidden="true"><use href="#sun"/></svg><span>光</span></button>
+      <button type="button" id="tone" class="pin" aria-label="トーンの位置" aria-describedby="how" title="ドラッグまたは矢印キーで柄を移動"><svg aria-hidden="true"><use href="#move"/></svg><span>トーン</span></button>
+     </div>
+    </div>
+    <div class="try" hidden>
+     <p id="how">黄色の光と緑のトーンをドラッグしてみよう<span class="sr">。選択後に矢印キーでも動かせます。</span></p>
+     <div class="swatches" role="group" aria-label="トーンの文字">
+      <button type="button" aria-pressed="false" data-ink="0"><i></i>基本</button>
+      <button type="button" aria-pressed="false" data-ink="1"><i></i>毛束</button>
+      <button type="button" aria-pressed="false" data-ink="2"><i></i>網点</button>
+      <button type="button" aria-pressed="true" data-ink="3"><i></i>斜線</button>
+      <button type="button" aria-pressed="false" data-ink="4"><i></i>横線</button>
+     </div>
+     <div id="pos" class="sr" role="status"></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="guide" class="wrap section">
+  <h2>使い方</h2>
+  <div class="guide-grid">
+   <div class="record">
+    <img id="clip" alt="かんたんモードで星見ねこの光と斜線を動かす操作例" width="1050" height="892" src="./assets/poster.png" loading="lazy">
+    <button id="play" type="button" hidden><span aria-hidden="true">▶</span>操作を見る（5秒）</button>
+    <noscript><a href="./assets/drag.gif">操作GIFを見る</a></noscript>
+   </div>
+   <div class="steps">
+    <ol>
+     <li><h3>AAを貼り付ける</h3><p>「AAを貼る」から原稿を貼り付けます。MLT・TXTファイルも読み込めます。</p></li>
+     <li><h3>柄を選び、光を動かす</h3><p>「おすすめ」と「その他パターン」に各25種。黄色で光を、緑で柄の位置を調整します。影が広がりすぎたら「柄のみ」を試してください。</p></li>
+     <li><h3>仕上がりを見てコピー</h3><p>「プレビュー」で元のAAと左右比較。「完成AAをコピー」で、編集した文字をそのまま取り出せます。</p></li>
+    </ol>
+    <a class="textlink" href="./app/index.html">かんたんモードで始める<svg aria-hidden="true"><use href="#arr"/></svg></a>
+   </div>
+  </div>
+ </section>
+ <div class="lower">
+ <section id="faq" class="wrap section split">
+  <h2>よくある質問</h2>
+  <div>
+   <details><summary>ブラウザ版とZIP版の違いは？</summary><p>編集機能は同じです。ブラウザ版はサイトからすぐに使えます。ZIP版は展開後、同梱のHTMLを開くとオフラインでも使えます。説明書と、星見ねこ・灯台の作例9枚を収めたMLT付きです。</p></details>
+   <details><summary>入力したAAはどこに保存されますか？</summary><p>原稿はブラウザ内で処理され、編集ツールから外部へ送信されません。自動保存は初期設定で有効です。共用PCでは「作業履歴」の設定を先に確認してください。</p><p>別のブラウザやZIP版へ移るときは、「作業履歴」から「今のJSON」で保存し、移行先で「読込」を使ってください。</p></details>
+   <details><summary>スレに貼ったときのズレを防げますか？</summary><p>かんたんモードでは、半角空白が連続しないように全角空白や点などで幅を調整します。フォントや行間は掲示板ごとに違うため、投稿先のプレビューでもご確認ください。</p></details>
+   <details><summary>髪や服など、一部分だけに影をつけたいときは？</summary><p>「柄の場所」で範囲を選びます。細かく塗り分けるときは「本文」から「精密スキャンで開く」へ進み、詳細モードでマスクやブラシを使ってください。</p></details>
+   <details><summary>不具合や要望はどこに送れますか？</summary><p><a href="https://github.com/KNTRI/ToneLab/issues/new">GitHub Issues</a> に、バージョン、ブラウザ、操作手順をお寄せください。公開されるため、未公開の原稿や作業履歴は添付しないでください。</p></details>
+  </div>
+ </section>
+ <section id="release" class="wrap section split">
+  <h2>更新履歴</h2>
+  <div class="release">
+   <div><strong>v0.84</strong><time datetime="2026-12-26">2026.12.26</time></div>
+   <p>トーン研究室の配布版を公開。かんたんモードで使える50種類の組み合わせ、左右比較、投稿用の空白調整、練習用のAAを収録しました。</p>
+   <a class="textlink" href="https://github.com/KNTRI/ToneLab/releases">GitHub Releases で見る<svg aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+ </section>
+ </div>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="./assets/logo.svg" alt="" width="30" height="30"><b>字組</b><span>トーン研究室</span></a><div><a href="./OFL.txt">字形のライセンス</a><a href="https://github.com/KNTRI/ToneLab">GitHub</a></div></div></footer>
+</body>
+</html>

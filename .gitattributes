@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.zip binary
+docs/app/index.html -text
+docs/OFL.txt -text
