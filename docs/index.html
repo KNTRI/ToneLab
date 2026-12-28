@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#fbfaf4">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 
-<title>字組 トーン研究室 v1.00｜AAに光と影をつける無料ツール</title>
+<title>字組 トーン研究室 v1.01｜AAに光と影をつける無料ツール</title>
 <meta name="description" content="AAを貼り付けて、光とトーンをドラッグ。陰影をつけたAAを文字のままコピーできます。ブラウザ版とダウンロード版を無料で公開。">
 <link rel="canonical" href="https://kntri.github.io/ToneLab/">
 <meta property="og:url" content="https://kntri.github.io/ToneLab/">
@@ -47,12 +47,12 @@
  <section class="intro" aria-label="字組 トーン研究室">
   <div class="wrap hero">
    <div class="lead">
-    <div class="kicker"><span>v1.00</span>正式版</div>
+    <div class="kicker"><span>v1.01</span>正式版</div>
     <h1>いつものAAに、<br><em>光<svg viewBox="0 0 80 75" aria-hidden="true"><path d="M9 42 1 40M16 29 5 20M26 20 22 7"/></svg></em>と<em>影</em>を。</h1>
     <p>光とトーンをドラッグして、陰影を調整。<br>仕上がったAAは文字のまま、<br class="small">スレに貼り付けられます。</p>
     <div class="actions">
      <a class="btn main" href="./app/index.html">ブラウザで使う<svg aria-hidden="true"><use href="#arr"/></svg></a>
-     <a class="btn minor" href="https://github.com/KNTRI/ToneLab/releases/download/v1.00/Jigumi_ToneLab.zip"><svg aria-hidden="true"><use href="#down"/></svg>ZIPをダウンロード</a>
+     <a class="btn minor" href="https://github.com/KNTRI/ToneLab/releases/latest/download/Jigumi_ToneLab.zip"><svg aria-hidden="true"><use href="#down"/></svg>ZIPをダウンロード</a>
     </div>
     <p class="micro">インストール不要<span>旧版の履歴を引き継げます</span></p>
    </div>
@@ -106,7 +106,7 @@
   <h2>よくある質問</h2>
   <div>
    <details><summary>ブラウザ版とZIP版の違いは？</summary><p>編集機能は同じです。ブラウザ版はサイトからすぐに使えます。ZIP版は展開後、同梱のHTMLを開くとオフラインでも使えます。説明書と、星見ねこ・灯台の作例9枚を収めたMLT付きです。</p></details>
-   <details><summary>旧版の続きから編集するには？</summary><p>同じサイトで通常版をお使いの場合は「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.00で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。原稿集は元のMLT、目視記録はプロファイルJSONも残してください。</p></details>
+   <details><summary>旧版の続きから編集するには？</summary><p>同じブラウザで公式サイトの通常版を使う場合、v1.00 の作業履歴や設定はそのまま使えます。v0.99.5 以前や RC1 から移すときは、「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.01で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。原稿集は元のMLT、目視記録はプロファイルJSONも残してください。</p></details>
    <details><summary>入力したAAはどこに保存されますか？</summary><p>原稿はブラウザ内で処理され、編集ツールから外部へ送信されません。自動保存は初期設定で有効です。共用PCでは「作業履歴」の設定を先に確認してください。</p><p>別のブラウザやZIP版へ移るときは、「作業履歴」から「今のJSON」で保存し、移行先で「読込」を使ってください。</p></details>
    <details><summary>スレに貼ったときのズレを防げますか？</summary><p>連続する半角空白を全角空白や点で調整します。投稿チェックで行幅の変化とCP932外の文字を確認できます。投稿先のフォントや仕様で表示が変わる場合があります。</p></details>
    <details><summary>髪や服など、一部分だけに影をつけたいときは？</summary><p>「面を選ぶ」で範囲を指定して反映したら、「光と影の仕上げ」から「選択面で照らす」を選びます。より細かく調整する場合は「本文」から「精密スキャンで開く」へ進んでください。</p></details>
@@ -116,6 +116,8 @@
  <section id="release" class="wrap section split">
   <h2>更新履歴</h2>
   <div class="release">
+   <div><strong>v1.01</strong><time datetime="2026-12-28">2026.12.28</time></div>
+   <p>かんたんモードで光芒のガイド線が左上に小さく表示される不具合を修正しました。「光芒」を選び、黄色の光をドラッグすると、AA全体に光の向きを示す点線が表示されます。</p>
    <div><strong>v1.00</strong><time datetime="2026-12-28">2026.12.28</time></div>
    <p>「作業履歴」から旧版の履歴をコピーできるようになりました。光や柄をドラッグで調整し、投稿前に空白・行幅・文字コードを確認できます。MLTの上下の空行も保ちます。</p>
    <div><strong>v0.84</strong><time datetime="2026-12-26">2026.12.26</time></div>
