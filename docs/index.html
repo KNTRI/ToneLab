@@ -7,15 +7,15 @@
 <meta name="theme-color" content="#fbfaf4">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 
-<title>字組 トーン研究室 v1.01｜AAに光と影をつける無料ツール</title>
-<meta name="description" content="AAを貼り付けて、光とトーンをドラッグ。陰影をつけたAAを文字のままコピーできます。ブラウザ版とダウンロード版を無料で公開。">
+<title>字組 トーン研究室 v1.16｜AAに光と影をつける無料ツール</title>
+<meta name="description" content="AAに背景や光、雨や雪を重ねて、文字のままコピーできる無料ツール。v1.00からv1.16までの機能解説、操作ガイド、ブラウザ版とオフライン版を公開しています。">
 <link rel="canonical" href="https://kntri.github.io/ToneLab/">
 <meta property="og:url" content="https://kntri.github.io/ToneLab/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="字組 トーン研究室">
-<meta property="og:title" content="いつものAAに、光と影を。｜字組 トーン研究室">
-<meta property="og:description" content="光とトーンをドラッグして、仕上がりを文字のままコピー。星見ねこで試してみよう。">
+<meta property="og:title" content="字組 トーン研究室 v1.16｜AAに光と影、背景と雨を重ねよう">
+<meta property="og:description" content="背景合成と14組の演出テンプレートを追加。雨や雪を残したまま、柄と光をドラッグで調整できます。">
 <meta property="og:image" content="https://kntri.github.io/ToneLab/assets/cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,9 @@
 <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/site.css">
 <script defer src="./assets/sample.js"></script>
+<link rel="stylesheet" href="./assets/changes116.css">
 <script defer src="./assets/desk.js"></script>
+<script defer src="./assets/lesson116.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -40,21 +42,21 @@
 <header id="top">
  <div class="wrap nav">
   <a class="brand" href="./"><img src="./assets/logo.svg" width="39" height="39" alt=""><b>字組</b><span>トーン研究室</span></a>
-  <nav aria-label="メイン"><a href="#guide">使い方</a><a href="#faq">よくある質問</a><a href="#release">更新履歴</a><a class="git" href="https://github.com/KNTRI/ToneLab" aria-label="GitHub リポジトリ"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></nav>
+  <nav aria-label="メイン"><a href="#features">新機能</a><a href="#guide">使い方</a><a href="#faq">よくある質問</a><a href="#release">版ごとの解説</a><a class="git" href="https://github.com/KNTRI/ToneLab" aria-label="GitHub リポジトリ"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></nav>
  </div>
 </header>
 <main id="main">
  <section class="intro" aria-label="字組 トーン研究室">
   <div class="wrap hero">
    <div class="lead">
-    <div class="kicker"><span>v1.01</span>正式版</div>
+    <div class="kicker"><span>v1.16</span>正式版<a href="#features">4つのタブを見る ↓</a></div>
     <h1>いつものAAに、<br><em>光<svg viewBox="0 0 80 75" aria-hidden="true"><path d="M9 42 1 40M16 29 5 20M26 20 22 7"/></svg></em>と<em>影</em>を。</h1>
-    <p>光とトーンをドラッグして、陰影を調整。<br>仕上がったAAは文字のまま、<br class="small">スレに貼り付けられます。</p>
+    <p>光と柄をドラッグ。背景に雨や雪を重ねても、<br>完成したAAは文字のままスレに貼れます。</p>
     <div class="actions">
      <a class="btn main" href="./app/index.html">ブラウザで使う<svg aria-hidden="true"><use href="#arr"/></svg></a>
      <a class="btn minor" href="https://github.com/KNTRI/ToneLab/releases/latest/download/Jigumi_ToneLab.zip"><svg aria-hidden="true"><use href="#down"/></svg>ZIPをダウンロード</a>
     </div>
-    <p class="micro">インストール不要<span>旧版の履歴を引き継げます</span></p>
+    <p class="micro">インストール不要<span>旧版からの引き継ぎに対応</span></p>
    </div>
    <div class="lab" aria-label="星見ねこのAAでお試し">
     <div class="labtop">
@@ -83,6 +85,29 @@
    </div>
   </div>
  </section>
+ <section id="features" aria-labelledby="feature-head">
+  <div class="wrap section">
+   <div class="feature-head"><div><p class="eyebrow">v1.16　かんたんモード</p>
+    <h2 id="feature-head">雨を残して、毛並みを変える。</h2></div><a class="textlink" href="#release">v1.00からの変更点 ↓</a>
+   </div>
+   <p class="feature-intro">「夕立の帰り道」を選んだあとも、猫の柄や光を調整できます。4つのタブを行き来して、同じAAに背景と演出を重ねてみましょう。</p>
+   <div class="lesson">
+    <div class="lesson-steps">
+     <div class="switcher" aria-label="操作例の切り替え" role="group">
+      <a href="./guide.html#templates" data-shot="scene" aria-current="step"><span>01</span><b>テンプレート調整</b><small>夕暮れの光と斜めの雨を重ねます。「効果の強さ」で雨の量を調整。</small></a>
+      <a href="./guide.html#tabs" data-shot="tone"><span>02</span><b>柄・光源</b><small>「毛束 × つや」を選び、緑の印をドラッグ。光沢の帯を猫の耳に合わせます。</small></a>
+      <a href="./guide.html#light" data-shot="light"><span>03</span><b>光と影</b><small>手前の猫だけを照らします。線が消えすぎたら「線を保護」を押します。</small></a>
+      <a href="./guide.html#quick-bg" data-shot="bg"><span>04</span><b>背景合成</b><small>「海辺」を選び、猫をドラッグして配置。自分で描いた背景も使えます。</small></a>
+     </div>
+     <a class="textlink" href="./guide.html#tabs">4つのタブの使い方 <svg aria-hidden="true"><use href="#arr"/></svg></a>
+    </div>
+    <figure id="lesson-view">
+     <a href="./assets/scene116.png" title="操作例を原寸で開く"><img src="./assets/scene116.png" loading="lazy" alt="星見ねこに夕立の帰り道を適用し、場面全体の光を調整する画面" width="1360" height="904"></a>
+     <figcaption><span aria-live="polite">01　テンプレート調整</span><a href="./assets/scene116.png">原寸で見る ↗</a></figcaption>
+    </figure>
+   </div>
+  </div>
+ </section>
  <section id="guide" class="wrap section">
   <h2>使い方</h2>
   <div class="guide-grid">
@@ -95,7 +120,7 @@
     <ol>
      <li><h3>AAを貼り付ける</h3><p>「AAを貼る」から原稿を貼り付けます。MLT・TXTファイルも読み込めます。</p></li>
      <li><h3>柄を選び、光を動かす</h3><p>「おすすめ」と「その他パターン」に各25種。黄色で光を、緑で柄の位置を調整します。影が広がりすぎたら「柄のみ」を試してください。</p></li>
-     <li><h3>投稿前に確認する</h3><p>「プレビュー」で元のAAと左右比較。「投稿チェック」で空白、行幅、文字コードを確認してからコピーします。</p></li>
+     <li><h3>投稿前に確認する</h3><p>「同時表示」で元のAAと見比べます。「投稿チェック」で空白、行幅、文字コードを確認してからコピーします。</p></li>
     </ol>
     <a class="textlink" href="./guide.html">操作ガイドを読む</a>　<a class="textlink" href="./app/index.html">かんたんモードで始める<svg aria-hidden="true"><use href="#arr"/></svg></a>
    </div>
@@ -105,25 +130,40 @@
  <section id="faq" class="wrap section split">
   <h2>よくある質問</h2>
   <div>
-   <details><summary>ブラウザ版とZIP版の違いは？</summary><p>編集機能は同じです。ブラウザ版はサイトからすぐに使えます。ZIP版は展開後、同梱のHTMLを開くとオフラインでも使えます。説明書と、星見ねこ・灯台の作例9枚を収めたMLT付きです。</p></details>
-   <details><summary>旧版の続きから編集するには？</summary><p>同じブラウザで公式サイトの通常版を使う場合、v1.00 の作業履歴や設定はそのまま使えます。v0.99.5 以前や RC1 から移すときは、「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.01で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。原稿集は元のMLT、目視記録はプロファイルJSONも残してください。</p></details>
+   <details><summary>ブラウザ版とZIP版の違いは？</summary><p>編集機能は同じです。ブラウザ版はサイトからすぐに使えます。ZIP版は展開後、同梱のHTMLを開くとオフラインでも使えます。通常版とプライベート版、操作ガイド、MLT作例11ファイル・計116枚を収録しています。</p></details>
+   <details><summary>旧版の続きから編集するには？</summary><p>同じブラウザで公式サイトの通常版を使う場合、v1.00 の作業履歴や設定はそのまま使えます。v0.99.5 以前や RC1 から移すときは、「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.16で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。原稿集は元のMLT、目視記録はプロファイルJSONも残してください。</p></details>
+   <details><summary>演出を残したまま柄を直すには？</summary><p>「柄・光源」に移るだけで、そのまま調整できます。「テンプレート調整」で動かす光は場面全体の光です。手前のAAの光は「柄・光源」か「光と影」で動かします。</p></details>
+   <details><summary>トーンと背景をまとめて保存するには？</summary><p>かんたんモードでは「作業履歴」→「今のJSON」で、手前のAA、柄、光、演出、背景と配置を保存します。非表示にした背景も含まれるので、共有する前にご確認ください。詳細モードの演出では「作業保存」を使います。</p></details>
    <details><summary>入力したAAはどこに保存されますか？</summary><p>原稿はブラウザ内で処理され、編集ツールから外部へ送信されません。自動保存は初期設定で有効です。共用PCでは「作業履歴」の設定を先に確認してください。</p><p>別のブラウザやZIP版へ移るときは、「作業履歴」から「今のJSON」で保存し、移行先で「読込」を使ってください。</p></details>
    <details><summary>スレに貼ったときのズレを防げますか？</summary><p>連続する半角空白を全角空白や点で調整します。投稿チェックで行幅の変化とCP932外の文字を確認できます。投稿先のフォントや仕様で表示が変わる場合があります。</p></details>
-   <details><summary>髪や服など、一部分だけに影をつけたいときは？</summary><p>「面を選ぶ」で範囲を指定して反映したら、「光と影の仕上げ」から「選択面で照らす」を選びます。より細かく調整する場合は「本文」から「精密スキャンで開く」へ進んでください。</p></details>
+   <details><summary>髪や服など、一部分だけに影をつけたいときは？</summary><p>「柄・光源」→「面を選ぶ」で範囲を指定し、「反映して閉じる」を押します。もう一度柄を選ぶと最後に選んだ面で光と柄を動かせます。より細かく調整する場合は「本文」から「精密スキャンで開く」へ進んでください。</p></details>
    <details><summary>不具合や要望はどこに送れますか？</summary><p><a href="https://github.com/KNTRI/ToneLab/issues/new">GitHub Issues</a> に、バージョン、ブラウザ、操作手順をお寄せください。公開されるため、未公開の原稿や作業履歴は添付しないでください。</p></details>
   </div>
  </section>
- <section id="release" class="wrap section split">
-  <h2>更新履歴</h2>
-  <div class="release">
-   <div><strong>v1.01</strong><time datetime="2026-12-28">2026.12.28</time></div>
-   <p>かんたんモードで光芒のガイド線が左上に小さく表示される不具合を修正しました。「光芒」を選び、黄色の光をドラッグすると、AA全体に光の向きを示す点線が表示されます。</p>
-   <div><strong>v1.00</strong><time datetime="2026-12-28">2026.12.28</time></div>
-   <p>「作業履歴」から旧版の履歴をコピーできるようになりました。光や柄をドラッグで調整し、投稿前に空白・行幅・文字コードを確認できます。MLTの上下の空行も保ちます。</p>
-   <div><strong>v0.84</strong><time datetime="2026-12-26">2026.12.26</time></div>
-   <p>トーン研究室の配布版を公開。かんたんモードで使える50種類の組み合わせ、左右比較、投稿用の空白調整、練習用のAAを収録しました。</p>
-   <a class="textlink" href="https://github.com/KNTRI/ToneLab/releases">GitHub Releases で見る<svg aria-hidden="true"><use href="#out"/></svg></a>
-  </div>
+ <section id="release" class="wrap section" aria-labelledby="versions">
+  <div class="feature-head"><h2 id="versions">v1.00からの機能解説</h2><a class="textlink" href="https://github.com/KNTRI/ToneLab/releases">配布履歴を見る ↗</a></div>
+  <p class="past-intro">v1.01以降に試作した機能を、v1.16にまとめました。手順は最新版の画面に合わせています。</p>
+  <ol class="history" reversed>
+   <li id="v116"><div>v1.16 <span>最新版</span></div><div><h3>演出を残したまま、4つのタブで調整</h3>
+   <p>かんたんモードでは、手前のAAと場面全体の光を別々に動かせます。新しく選ぶ演出は「トーンの上に適用」が標準です。旧版で「原稿に適用」を選んでいた場合、手前の柄や光を変えた時点でトーンに重なります。「演出を外す」を押しても、柄、手前の光、背景の位置は残ります。</p><a href="./guide.html#tabs">タブごとの役割</a></div></li>
+   <li id="v115"><div>v1.15</div><div><h3>かんたんモードで背景を1枚追加</h3>
+   <p>夜景、海辺、窓辺のほか、貼り付けたAAやMLTの1枚を背景にできます。作業後の絵をドラッグして手前の位置を決め、奥にもう1人置きたいときは「詳細モードで合成を続ける」を押します。</p><a href="./guide.html#quick-bg">背景の選び方と配置</a></div></li>
+   <li id="v114"><div>v1.14</div><div><h3>場面と特殊効果を14組の見本から選択</h3>
+   <p>「一覧・管理」では、作業中のAAで「初雪の記憶」などの仕上がりを確認できます。気に入った調整は自作テンプレートに保存。比較表示は「同時表示」と「表示なし」を切り替えられます。</p><a href="./guide.html#templates">14組の使いどころと保存</a></div></li>
+   <li id="v113"><div>v1.13</div><div><h3>明るい面から影までを、文字の密度で滑らかに</h3>
+   <p>「光と影」の「なめらかさ」で境目を調整します。詳細モードの背景合成で比較元を「v1.12 の陰影」にすると、同じ光源で従来の陰影と見比べられます。新規の初期値は75％です。</p><a href="./guide.html#blend">旧版の陰影と比較</a></div></li>
+   <li id="v112"><div>v1.12</div><div><h3>作業前と作業後を並べたまま編集</h3>
+   <p>光を動かしながら、目や髪の線が残っているか確認できます。横長のAAは上下に、縦長のAAは左右に。背景合成では「照明・効果なし」を比較元にして、配置を変えずに光の違いを確認できます。</p><a href="./guide.html#scene">比較画面の使い方</a></div></li>
+   <li id="v111"><div>v1.11</div><div><h3>背景と前後の人物を重ね、同じ光で照らす</h3>
+   <p>AA合成研究室の合成エンジンを移植しました。詳細モードで「夜景と雪だるまで試す」を選ぶと、背景・奥の人物・手前の人物の3層で、足元の影や照り返しを試せます。</p><a href="./guide.html#layers">猫と雪だるまで3層合成</a></div></li>
+   <li id="v110"><div>v1.10</div><div><h3>夕暮れや回想に、雨や雪の演出を追加</h3>
+   <p>詳細モードの「演出」で場面と特殊効果を組み合わせます。「光を逆算」では、明るくしたい場所と影にしたい場所を塗って、最大3案の照明を比較できます。連続演出は5枚のMLTで保存できます。</p><a href="./guide.html#effects">演出と光の逆算</a></div></li>
+   <li id="v101"><div>v1.01</div><div><h3>光芒のガイド線をAA全体に表示</h3>
+   <p>光の向きを示す点線が左上に小さく表示される不具合を修正。光源の移動や左右反転に合わせてガイドが動きます。点線はコピーする本文に入りません。</p><a href="./guide.html#rays">光の束を交差させる</a></div></li>
+   <li id="v100"><div>v1.00</div><div><h3>既存のAAに陰影をつけて、文字のまま投稿</h3>
+   <p>「ニニニ」「:i:i:」などの反復模様を検出し、「面を選ぶ」で髪や服に範囲を絞れます。逆光や木漏れ日を重ね、「投稿チェック」で連続した半角空白、行幅、CP932で表せない文字を確認できます。</p><a href="./guide.html#book">面の選択</a>　<a href="./guide.html#post">投稿チェック</a>　<a href="./guide.html#save">旧版からの引き継ぎ</a></div></li>
+  </ol>
+  <p class="earlier">初回配布は <a href="https://github.com/KNTRI/ToneLab/releases/tag/v0.84">v0.84</a>。各公開版のZIPと変更内容はGitHub Releasesにあります。</p>
  </section>
  </div>
 </main>

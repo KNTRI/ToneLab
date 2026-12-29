@@ -1,0 +1,70 @@
+/* v1.16 */
+#features{background:#eef6ee;border-top:1px solid var(--line)}
+.lead .kicker a{margin-left:14px;letter-spacing:0;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.feature-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.feature-head .textlink{font-size:14px;line-height:1.6}
+.section .eyebrow{font-weight:700;color:var(--green);font-size:14px;letter-spacing:.085em;margin:0 0 8px}
+#features .feature-intro,.past-intro{max-width:48em;text-wrap:pretty}
+.lesson{display:grid;grid-template-columns:32% minmax(0,1fr);gap:5.5%;margin-top:32px;align-items:center}
+.switcher{display:grid;border-top:1px solid #bed6ca}
+.switcher :is(a,button){display:grid;line-height:1.52;padding:16px 6px 16px 14px;grid-template-columns:2.45em 1fr;gap:5px 0;border-bottom:1px solid #bed6ca;text-align:left;color:#254c41;width:100%;border-radius:0}
+.switcher :is(a,button):hover{background:#f8fcf6}
+.switcher [aria-current="step"]{box-shadow:inset 4px 0 var(--green);background:#fff;color:#005c49}
+.switcher span{font:600 14px/1.9 var(--mono);color:var(--green)}
+.switcher b{font-size:17px}
+.switcher small{grid-column:2;font-size:13px;color:var(--soft);line-height:1.75}
+.lesson-steps .textlink{margin-top:22px;font-size:14px}
+#lesson-view{margin:0;min-width:0}
+#lesson-view img{display:block;width:100%;height:auto;border:1px solid #a8c7b9;box-shadow:0 10px 28px #143d3210;border-radius:10px}
+#lesson-view figcaption{margin:11px 0 0;display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--soft)}
+#lesson-view figcaption a,.history a,.earlier a{color:var(--green);text-decoration:underline;text-underline-offset:.25em}
+#release{border-top:1px solid var(--line)}
+.history{padding:0;margin:32px 0 22px;border-top:1px solid #b7cdbd;list-style:none}
+.history li{display:grid;grid-template-columns:minmax(134px,21%) minmax(0,1fr);gap:5%;border-bottom:1px solid var(--line);padding:24px 0}
+.history li>div:first-child{color:var(--green);font:700 22px/1.55 var(--mono);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;align-self:start}
+.history li:first-child>div:first-child span{background:var(--green);color:white;font:700 12px/1.6 sans-serif;padding:2px 9px;border-radius:6px}
+.history h3{font-size:20px;line-height:1.65;letter-spacing:.01em}
+.history a{font-size:14px;font-weight:600}
+.history li p{margin:6px 0 7px;max-width:52em}
+#release .earlier{font-size:13px}
+#guide .steps .textlink+.textlink{margin-left:0}
+@media(max-width:990px){
+ .lesson{grid-template-columns:35% minmax(0,1fr);gap:4%}
+ .switcher :is(a,button){padding:11px 6px 11px 11px;grid-template-columns:2em 1fr}
+ .switcher small{font-size:12px}
+ .switcher b{font-size:16px}
+}
+@media(max-width:810px){
+ .feature-head{align-items:flex-start;flex-direction:column;gap:10px}
+ .lesson{display:flex;flex-direction:column;align-items:stretch;gap:0;margin-top:18px}
+ .lesson-steps{display:contents}
+ .switcher{grid-template-columns:1fr 1fr;border:0;gap:6px}
+ .switcher :is(a,button){display:flex;align-items:center;gap:6px;border-radius:7px;border:1px solid #bcd4c9;padding:9px 6px;justify-content:center}
+ .switcher [aria-current="step"]{background:var(--green);color:white;box-shadow:none;border-color:var(--green)}
+ .switcher [aria-current="step"] span{color:white}
+ .switcher b{font-size:14px}
+ .switcher span{font-size:12px}
+ .switcher small{display:none}
+ .lesson-steps .textlink{order:3;align-self:flex-start;margin-top:16px}
+ #lesson-view{margin-top:16px}
+ #lesson-view figcaption{align-items:baseline;gap:10px}
+ #lesson-view figcaption a{white-space:nowrap}
+ #lesson-view figcaption span{font-size:0}
+ #lesson-view figcaption span:after{content:attr(data-help);font-size:13px}
+ .history li{display:block;padding:18px 0}
+ .history li>div:first-child{font-size:18px;margin-bottom:4px}
+ .history h3{font-size:17px}
+ .history li p{font-size:14px}
+ .lead .kicker{font-size:12px}
+}
+@media(max-width:540px){
+ #guide .steps .textlink+.textlink{display:flex;width:fit-content;margin:8px 0 0 44px}
+ .nav nav>a{margin-left:10px}
+}
+@media(max-width:400px){
+ .switcher span{display:none}
+ .switcher b{font-size:13px}
+ .lead .kicker a{margin-left:9px}
+ .lead .kicker span{margin-right:7px}
+ .brand img{width:26px;height:26px}
+}
