@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="ja" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vob6gNFzrzj4OFdNhwk46UcvZf4j6CZySKsuTYTEA2c='; style-src 'unsafe-inline'; img-src data: blob:; media-src blob:; worker-src blob:; child-src blob:; frame-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>字組　トーン研究室 v1.16 配布版</title>
+<html lang="ja" translate="no"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-sYt+r2HdBGDjTl2rfZphEZYVeGiInKdGQqt7SJoAYQQ='; style-src 'unsafe-inline'; img-src data: blob:; media-src blob:; worker-src blob:; child-src blob:; frame-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>字組　トーン研究室 v1.16.1 配布版</title>
 <style>*{box-sizing:border-box}
 :root{--bg:#f3f5f4;--ink:#1c2b29;--fg:#334441;--soft:#5a6a66;--hair:#d9e0dd;--teal:#00695d;--mint:#e7f3ee;--active:#007766;--wash:#f5f8f6;--orange:#ab581a}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Yu Gothic UI","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;letter-spacing:.008em}
@@ -6916,7 +6916,7 @@ body:not(.easyOn)>header .top nav button:is(:hover,[aria-pressed=true]){color:wh
 
 <div id="distStatus" role="status">トーン研究室を準備しています。この表示が続く場合は、HTMLを端末に保存して新しい Chrome または Edge で開き直してください。<noscript>このツールでは JavaScript を使います。</noscript></div>
 <header><div class="wrap top">
- <div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="mark"><circle cx="20" cy="20" r="18"/></clipPath><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.5" cy="2.5" r="1.55" fill="currentColor"/></pattern></defs><g clip-path="url(#mark)"><circle cx="20" cy="20" r="18" fill="url(#dots)"/><path d="M0 40L40 0V40Z" fill="currentColor"/></g></svg><b>字組</b><h1>トーン研究室</h1><span id="eqBadge">かんたん　v1.16</span></div>
+ <div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="mark"><circle cx="20" cy="20" r="18"/></clipPath><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.5" cy="2.5" r="1.55" fill="currentColor"/></pattern></defs><g clip-path="url(#mark)"><circle cx="20" cy="20" r="18" fill="url(#dots)"/><path d="M0 40L40 0V40Z" fill="currentColor"/></g></svg><b>字組</b><h1>トーン研究室</h1><span id="eqBadge">かんたん　v1.16.1</span></div>
  <nav aria-label="ツール"><button id="eqEntry" data-tab="easy" aria-pressed="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h.15 M5 12h.15 M5 19h.15 M12 5h.15 M12 12h.15 M12 19h.15 M19 5h.15 M19 12h.15 M19 19h.15"/></svg>かんたん</button><button data-tab="bake" aria-pressed="true"><i data-i="bake"></i>陰影を焼く</button><button id="eqScene110" aria-haspopup="dialog" aria-controls="dr110" title="場面・照明の逆算・特殊効果・連続演出・合成・容量調整"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="m8 3 1.9 6L16 11l-6.1 1.8L8 19l-2-6.2L.5 11 6 9z"/><path d="M16 1v6m-3-3h6"/></svg>演出</button><button id="eqMix112" aria-haspopup="dialog" aria-controls="dr110" title="背景や奥の人物を重ねて照明を調整"><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="m2 6 8-4 8 4-8 4z" fill="#caeadc"/><path d="m2 10 8 4 8-4M2 14l8 4 8-4"/></svg>背景合成</button><button data-tab="forge" aria-pressed="false"><i data-i="grid"></i>トーン工房</button><button data-tab="light" aria-pressed="false"><i data-i="sun"></i>光と影</button><button data-tab="find"><i data-i="search"></i>トーン探索</button><button data-tab="check"><i data-i="scan"></i>AA解析</button></nav>
  <div class="uiNavActions"><button id="eqPro" title="今の仕上がりを残して詳細モードを表示"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h9m4 0h5M3 12h3m4 0h11M3 18h12m4 0h2M12 4h4v4h-4zM6 10h4v4H6zM15 16h4v4h-4z"/></svg>詳細モード</button><button id="pvOpen" type="button" aria-haspopup="dialog" aria-label="プライベートモードを開く" title="端末に保存せずに編集する"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3 8.7 8 11 5-2.3 8-6 8-11V5Z"/><path d="m8.5 11.5 2.3 2.3 4.7-5"/></svg><span id="pvName">プライベート</span></button><button id="whHub" type="button" aria-haspopup="dialog" title="作業履歴を開く（Ctrl＋Shift＋S）"><span class="whDot"></span>作業履歴<span id="whChip">準備中</span></button><button type="button" id="uiFind" aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k /" title="機能を探す（/）"><i data-i="search"></i><span>機能検索</span><kbd>/</kbd></button><button id="help" aria-label="使い方" title="使い方" class="plain"><i data-i="help"></i><span>使い方</span></button></div>
 </div></header>
@@ -7300,7 +7300,7 @@ body:not(.easyOn)>header .top nav button:is(:hover,[aria-pressed=true]){color:wh
   <h3>光と影の境目を調整する</h3>
   <p>「演出」の「場面」、または「背景合成」→「光と影」にある「なめらかさ」で、半影に使う点の数と間隔を調整します。「背景合成」の比較元で「v1.12 の陰影」を選ぶと、光の位置をそろえて見比べられます。</p>
   <p>新しく始めると75%です。従来の設定ファイルは0%で開きます。かんたんモードと照明スタジオでは「光と影の仕上げ」から調整できます。「立体感を加える」をオンにしてください。</p>
-  <h3>v1.16 で作業を引き継ぐ</h3>
+  <h3>v1.16.1 で作業を引き継ぐ</h3><p>夜景・海辺・窓辺の線の位置を揃えました。以前の作業には保存時の背景が残ります。修正した背景に入れ替えるには、かんたんモードの「背景合成」で同じ背景を選び直してください。手前の位置は引き継ぎます。</p>
   <p>同じブラウザで公式サイトの通常版を使う場合、v1.00 の保存先をそのまま使います。v0.99.5 以前や RC1 から移す場合は、次の手順をお使いください。</p>
   <p>通常版では「作業履歴」→「旧版から取込」から同じ保存先にある旧版の記録を選び、「履歴をコピー」→「選んだ版に戻る」で開けます。元の記録は残ります。見つからない場合やプライベート版では、旧版で「作業履歴」→「今のJSON」を保存し、この版で「作業履歴」→「読込」→「選んだ版に戻る」と進んでください。かんたんモードで保存される原稿は編集中の1枚です。元のMLTも残してください。</p>
   <h3>投稿する前に</h3>
@@ -7324,7 +7324,7 @@ body:not(.easyOn)>header .top nav button:is(:hover,[aria-pressed=true]){color:wh
  <details><summary>木漏れ日・光芒を試す</summary><p>作例の「森の鳥居・光芒」で試せます。自分のAAなら「光芒」を押して6種類の見本から選びます。黄色をドラッグすると光の束、緑を動かすと影が移動します。角度は「傾き」、太さと間隔は「広がり」で調整します。</p><p>「光の芯で白く抜く」を有効にして光の強さを90%以上、線のかすれを25%以上にすると、特に明るい部分で元の線が空白まで抜けます。「線を保護」で輪郭を残せます。台詞などの保護対象や、空白では幅が合わない文字は残ることがあります。</p></details>
  <details><summary>逆光・白飛びを試す</summary><p>「湖上の帆・逆光」を選ぶと、光の形が「水面反射」になります。黄色で光を、緑で水際と波を動かし、「プレビュー」の「前後比較」で元絵と見比べます。自分のAAでも「逆光・白飛び」を選べます。</p><p>白飛びを上げると、点の間隔が広がります。影を残すと、元から濃い部分にコロンが連なります。「標準」で元の柄に戻ります。幅や保護のために変更できない文字は残します。</p></details>
  <details><summary>保存しないで使う・反復面の判定</summary><p>盾のボタンから「プライベート」を選ぶと、通常の履歴に触れない新しいタブで編集できます。必要な作業は閉じる前に「今のJSON」で保存してください。</p><p>作例の「ニットの星見ねこ」で「元のAA」と仕上がりを見比べられます。上下に重なる「ニニニ」などの面は「おまかせ」で使えます。詳細モードの「精密スキャン」では「反復面の自動採用」を選んで「次へ」で確認し、残したい線は「保護する」で固定します。</p></details>
- <details><summary>配布版 v1.16　表示と字形について</summary>
+ <details><summary>配布版 v1.16.1　表示と字形について</summary>
   <p>「光と影の仕上げ」で落ち影・リムライト・部位の反射を調整できます。髪や小物の区分はスキャンと原稿集の記録を使います。設定を切ると従来の照明に戻ります。光や影の位置は原稿からの推定です。</p>
   <p>「柄・光源」→「面を選ぶ」では、既存トーンをクリックして追加・解除できます。部位ボタンで複数部位を選び、柄変更・除去・境界ぼかし・グラデーションの結果を「仕上がり」で確認します。保留と保護は対象外です。</p>
   <p>「続けて選ぶ」で同じ原稿に別の柄を追加し、「反映して閉じる」でまとめて確定します。「柄の場所」で「選んだ面に光と柄」にすると、最後に確定した範囲だけを通常の照明と柄で調整できます。「面の仕上がり」で確定時の結果に戻ります。他の範囲に切り替えると面編集を外します。直後なら取り消せます。</p>
@@ -8151,7 +8151,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <dialog id="liDlg" aria-labelledby="liTitle">
  <div id="liInner">
   <div class="liHead">
-   <h2 id="liTitle">照明スタジオ</h2><small>v1.16</small><span id="liName"></span>
+   <h2 id="liTitle">照明スタジオ</h2><small>v1.16.1</small><span id="liName"></span>
    <label><input id="liOn" type="checkbox">照明補正</label>
    <button data-close class="plain" aria-label="変更せず閉じる">×</button>
   </div>
@@ -9348,7 +9348,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  </div>
 </dialog>
 
-<footer class="spread"><span>字組　トーン研究室　v1.16 配布版</span><span>ＭＳ Ｐゴシック基準　16 px ／ 行送り 18 px</span></footer>
+<footer class="spread"><span>字組　トーン研究室　v1.16.1 配布版</span><span>ＭＳ Ｐゴシック基準　16 px ／ 行送り 18 px</span></footer>
 </main>
 <dialog id="vdDesk" aria-labelledby="vdTitle">
  <div class="vdTop vdBetween">
@@ -10478,7 +10478,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p>今の原稿では、髪と判定した面にだけ地色を入れます。位置を直すには材質を髪に指定してください。「手直しで塗った範囲」なら、手直しの「範囲追加」や影の筆で選んだ所に限定できます。「トーンを抜いた範囲」は除去した領域全体が対象です。髪以外のトーンも抜いた場合は、髪の自動判定か手直しを使ってください。書き込み済みの輪郭、文字、固定箇所、白抜きは保護されます。</p>
 <p>AAでは同じ位置に文字を二つ置けないため、同じ幅の文字を選んで地色と光を合成します。「毛筋を残す」は元の柄を優先し、「上のトーンを強める」は選んだ陰影の文字や密度を強めに反映します。「セル影」は明・中・暗をくっきり分けます。同幅の候補がない文字は元のままです。柄の一部も収まらない狭い空白では、通常の陰影を保ちます。</p>
 <p>髪の陰影の強さ、影の深さ、照り、反射光を個別に調整できます。光の向きは顔や服とも共通です。元の反復面を地色に移すと、上のトーンは標準の . : ; から始まります。地色を適用した後は、焼き付けトーンを切り替えても地色が残ります。髪の陰影を切ると髪は地色だけになり、地色を外すと通常の焼き付けに戻ります。</p>
-<p>漢字を含む作業用 JSON は v1.16 で再編集できます。MLT は合成時の本文を保存します。3枚保存は地色、陰影、合成の順で、64枚保存は P01〜P32 ごとに地色、合成の順です。標準の . : ; とこれまでの反復面は引き続き選べます。</p>
+<p>漢字を含む作業用 JSON は v1.16.1 で再編集できます。MLT は合成時の本文を保存します。3枚保存は地色、陰影、合成の順で、64枚保存は P01〜P32 ごとに地色、合成の順です。標準の . : ; とこれまでの反復面は引き続き選べます。</p>
 </section><section><h3>髪の天使の輪</h3>
 <p>「陰影を焼く」で「星見ねこ・線画」を選び、「天使の輪」を開きます。「帯を調整」の紫は主線、橙は2本目の光です。全体表示で中央の丸を動かすと光の帯が移動し、左右の四角を上下に動かすと丸みが変わります。「位置を戻す」で自動推定位置へ戻せます。</p>
 <p>「毛束の連動」を上げるほど、隣の毛束と光る高さがそろいます。下げると毛束ごとの傾きが強く出ます。「くっきり」は帯を細くして芯を白抜きにし、「柔らか」は広く薄く光らせます。「二重」は下に淡い光を添えます。「光源反転」は原稿全体の光を左右反転します。</p>
@@ -10701,7 +10701,7 @@ function preferences85(){
  const get=id=>document.getElementById(id);
  if(private85){
   document.documentElement.setAttribute('data-private','');
-  document.title='プライベート ｜ 字組 トーン研究室 v1.16';
+  document.title='プライベート ｜ 字組 トーン研究室 v1.16.1';
   get('pvOpen').title='プライベートモードで編集中。端末への自動保存はオフです。';
   get('pvOpen').setAttribute('aria-label','プライベートモードで編集中。保存の説明を表示');
   get('pvName').textContent='プライベート中';
@@ -34607,58 +34607,79 @@ function computeText(sc,align=!!doc.smooth,mode=doc.padMode||'plain',simple=enco
  return {run}
 }
 
- const skySample=()=>Array.from({length:30},(_,i)=>{
-  const row=Array(54).fill('　');
-  if(i<15)for(let j=0;j<54;j++)if((j*43+i*17)%73===4)row[j]=i%3?'ﾟ':'☆';
-  if(i===4)row[10]='○';
-  if(i===14||i===15){const k=i-14;row[4-k]='／';row[5+k]='＼';row[42-k]='／';row[43+k]='＼'}
-  if(i>=16&&i<24){
-   for(let j=0;j<54;j+=5){
-    let r=16+(13*j+8)%7;
-    if(i===r)for(let t=j;t<Math.min(j+5,54);t++)row[t]='＿';
-    else if(i>r){row[j]='｜';if(j<51)row[j+2]=(i+j)%3?'□':'■'}
-   }
+// The proportional editor measures a wide space as 11 pixels, a space as 5,
+// and a box-drawing cell as 16. Keep each visible mark on a measured stop.
+// Only the internal samples use this grid. Imported AA is already laid out.
+function sampleGrid115(rows,width,draw){
+ const unit=width('─'),empty=['　','　 ',' '].find(t=>width(t)===unit);
+ if(!empty)throw Error('背景の空白幅を確認してください。');
+ const seen=new Map([['　',empty],[' ',empty]]);
+ const cell=c=>{
+  if(!seen.has(c)){
+   const rest=unit-width(c);
+   const pad=['',' ','　','　 '].find(t=>width(t)===rest);
+   if(pad===undefined)throw Error('背景の字幅を確認してください。');
+   seen.set(c,c+pad)
   }
-  if(i===24)row.fill('－');
-  if(i>24)for(let j=0;j<54;j++)if((j*28+i*19)%43<7)row[j]='～';
-  return row.join('')
- }).join('\n');
-// Backgrounds consist entirely of AA, including the samples. No screen overlay
-// contributes pixels to the posted text. The classic scene uses the same skyline.
-function scenes115(sky){
- const make=fn=>Array.from({length:32},(_,y)=>{
+  return seen.get(c)
+ };
+ return Array.from({length:rows},(_,y)=>{
   const t=Array(54).fill('　');
-  const write=(x,s)=>{for(const c of s){if(x>=0&&x<t.length)t[x]=c;x++}};
-  fn(y,write,t);return t.join('')
- }).join('\n');
- const sea=make((y,w,t)=>{
-  if(y===3)w(38,'◯');
+  const put=(x,s)=>{for(const c of s)if(x<t.length)t[x++]=c};
+  draw(y,put,t);
+  return t.map(cell).join('')
+ }).join('\n')
+}
+function skyline115(t,y,houses,base,night){
+ for(const [left,n,top] of houses){
+  if(y<top||y>base)continue;
+  const end=left+n-1;
+  if(y===top||y===base){
+   t.fill('─',left,end+1);
+   t[left]=t[end]=y===base?'┴':'┬';
+   continue
+  }
+  t[left]=t[end]='│';
+  for(let x=left+1;x<end;x+=2){
+   const z=(x*11+y*7+top*3)%13;
+   if(z<(night?9:6))t[x]=night&&z<3?'日':'□'
+  }
+ }
+}
+function skySample(width){
+ const blocks=[[0,5,17],[6,4,19],[11,5,16],[17,4,18],[22,5,20],[28,5,18],[34,4,16],[39,4,19],[44,5,17],[50,4,20]];
+ return sampleGrid115(30,width,(y,w,t)=>{
+  if(y<15)for(let x=0;x<54;x++)if((x*43+y*17)%73===4)t[x]=y%3?'°':'☆';
+  if(y===4)t[10]='○';
+  if(y===24)t.fill('─');
+  skyline115(t,y,blocks,24,true);
+  if(y>24)for(let x=0;x<54;x++)if((x*28+y*19)%43<7)t[x]='～'
+ })
+}
+function scenes115(sky,width){
+ const sea=sampleGrid115(32,width,(y,w,t)=>{
+  if(y===3)t[38]='◯';
   if(y===5)w(7,'＿人＿');
   if(y===6){w(4,'￣　　　￣￣');w(41,'＿冖￣冖＿')}
-  if(y===9){w(5,'⌒Ｖ⌒');w(47,'⌒Ｖ⌒')}
+  if(y===9){w(5,'⌒∨⌒');w(47,'⌒∨⌒')}
   if(y===13){w(0,'＿＿');w(50,'＿／￣＼')}
-  if(y===14){w(2,'＼＿＿＿＿');w(44,'＿／￣')}
+  if(y===14){w(2,'＼＿＿＿＿');w(44,'＿／￣￣￣￣')}
   if(y===15)t.fill('─');
-  if(y>15&&y<26)for(let i=0;i<53;i++)if((i*27+y*37)%59<5)w(i,(i+y)%3?'～':'─');
-  if(y===21||y===23)t.fill('━');
-  if(y>21&&y<31&&y!==23)for(let x=3;x<54;x+=13)t[x]='┃';
-  if(y===31)t.fill('￣')
+  if(y>15&&y<26)for(let x=0;x<54;x++)if((x*27+y*37)%59<5)t[x]=(x+y)%3?'～':'─';
+  if(y===21||y===23||y===31)t.fill('─');
+  if(y>=21)for(const x of [5,19,34,48])t[x]=y===21?'┬':y===23?'┼':y===31?'┴':'│'
  });
- const windowAA=make((y,w,t)=>{
-  if(y===5||y===9||y===14)w(y===5?5:y===9?35:1,'．　　。　　　・');
-  if(y===7)w(39,'＿人＿');
-  if(y===8)w(37,'￣　　　￣￣');
-  if(y>=16&&y<=26){
-   for(let x=0;x<54;x+=6){
-    const bottom=16+(x*13)%7;
-    if(y===bottom)w(x,'＿＿＿＿＿');
-    if(y>bottom)w(x,y%2?'│□　□│':'│　　　│')
-   }
-  }
-  if([0,2,27,29].includes(y))t.fill('━');
-  if(y===11)t.fill('─');
-  if(y<28)for(const x of [0,15,16,37,38,53])t[x]='┃';
-  if(y>29)w(0,'│　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　│')
+ const blocks=[[1,4,19],[6,4,16],[16,4,21],[21,4,18],[26,5,19],[32,5,17],[44,3,21],[48,5,16]];
+ const windowAA=sampleGrid115(32,width,(y,w,t)=>{
+  if(y===5||y===9||y===14)w(y===5?5:y===9?39:1,'°　　°　　　°');
+  if(y===7)w(40,'＿人＿');
+  if(y===8)w(39,'￣　　　￣￣');
+  const bar=[0,2,11,27,29,31].includes(y);
+  if(bar)t.fill('─');
+  skyline115(t,y,blocks,27,false);
+  t[0]=y===0?'┌':y===31?'└':bar?'├':'┃';
+  t[53]=y===0?'┐':y===31?'┘':bar?'┤':'┃';
+  if(y<=27)for(const x of [10,11,42,43])t[x]=y===0?'┬':y===27?'┴':bar?'┼':'│'
  });
  return [['夜景',sky],['海辺',sea],['窓辺',windowAA]].map(([name,src])=>({name,src}))
 }
@@ -35731,7 +35752,7 @@ function setupStage110(deps){
  // Compositing tools occupy the same tab as v1.13. Imported AA remains plain
  // text, and a failed preview never replaces the current scene.
  const snow112="　　　　　＿＿＿\n　　　　/ﾆﾆﾆﾆﾆﾆヽ\n　　　 └┬──┬┘\n　　　 ／　　　　　＼\n　　 /　　 ●　　 ● ヽ\n　　 |　〃　　 ▽　 〃|\n　　 ヽ　　　ヽ_ノ　　ﾉ\n＼　 　｀r=========く　　　／\n　ヾ ／:i:i:i:i:i:i:i:i:i:i:i:i:＼　〃\n　 /　￣「:i:i|￣●￣￣ ヽ\n　|　　　|i:i:i|　　　　　　　|\n　|　　　^^^^　 ●　　　　|\n　ヽ　　　　　　　　　　　/　\n　　 ＼＿＿＿＿＿／";
- const stuff112={background:['背景','夜景',skySample()],backPerson:['奥の人物','雪だるま',snow112]};
+ const stuff112={background:['背景','夜景',skySample(E.width)],backPerson:['奥の人物','雪だるま',snow112]};
  const undo112=[],redo112=[];
  const steps112=['layer','smooth','pad','paper','atX','atY','bx','by','castWall','castFloor','ambient','haze','backPerson','background','x','y','lit','story','frame'];
  const snap112=()=>Object.fromEntries(steps112.map(k=>[k,c[k]]));
@@ -35873,7 +35894,7 @@ function setupStage110(deps){
  ed112.addEventListener('keydown',e=>{e.stopPropagation();if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();accept112(false)}});
  function wire112(){
   btn('BgSlot',()=>edit112('background'));btn('BackSlot',()=>edit112('backPerson'));
-  btn('Try',()=>apply112({background:skySample(),backPerson:snow112,layer:true,atX:96,atY:100,bx:14,by:90},1));
+  btn('Try',()=>apply112({background:skySample(E.width),backPerson:snow112,layer:true,atX:96,atY:100,bx:14,by:90},1));
   btn('Home112',()=>{const {atX,atY,bx,by,pad}=E.defaults();apply112({atX,atY,bx,by,pad},1)});
   for(const [k,name] of [['background','BgMini'],['backPerson','BackMini']]){
    const el=$(name);if(el){
@@ -37434,7 +37455,7 @@ function setupStage110(deps){
   const rail995=el('Scroll995'),sheet995=el('Book995'),query995=el('Find995');
   const mobile995=()=>matchMedia('(max-width:830px)').matches;
   let tool115='tone';
-  const where115=el('Back115'),shelf115=scenes115(skySample());
+  const where115=el('Back115'),shelf115=scenes115(skySample(film114.width),film114.width);
   const defaults115={atX:50,atY:100,pad:24,paper:0};
   const placing115=()=>tool115==='bg'&&u?.bg115?.enabled&&out?.mix115&&!compare;
   const baseBox115=()=>({x:0,y:0,w:100,h:100});

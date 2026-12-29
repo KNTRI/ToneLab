@@ -1,8 +1,14 @@
-# 字組 トーン研究室 v1.16
+# 字組 トーン研究室 v1.16.1
 
 AAに光と影をつけて、背景や雨、雪を重ねられる無料の編集ツールです。仕上がりは文字のままコピーできます。
 
 [ブラウザで使う](https://kntri.github.io/ToneLab/app/)　｜　[公式サイト](https://kntri.github.io/ToneLab/)　｜　[操作ガイド](https://kntri.github.io/ToneLab/guide.html)　｜　[最新版のZIP](https://github.com/KNTRI/ToneLab/releases/latest/download/Jigumi_ToneLab.zip)
+
+## v1.16.1 で背景の線を修正
+
+夜景のビル、海辺の手すり、窓辺の窓枠が行ごとにずれる問題を修正しました。以前の作業には保存時の背景が残ります。かんたんモードの「背景合成」で同じ背景を選び直すと、手前の位置を保ったまま修正版に交換できます。
+
+[背景だけのMLT 3枚を保存](https://kntri.github.io/ToneLab/assets/Backgrounds1161.mlt)　｜　[作例と差し替え手順](https://kntri.github.io/ToneLab/guide.html#quick-bg)
 
 ## 雨を残したまま、猫の毛並みを変えてみる
 
@@ -18,6 +24,7 @@ AAに光と影をつけて、背景や雨、雪を重ねられる無料の編集
 
 | 版 | できること |
 | --- | --- |
+| [v1.16.1](https://kntri.github.io/ToneLab/guide.html#quick-bg) | 文字の表示幅を使って夜景・海辺・窓辺の線を揃え、背景だけのMLTを追加 |
 | [v1.16](https://kntri.github.io/ToneLab/guide.html#tabs) | 4タブを常時表示。演出を残したまま、手前の光や柄を編集 |
 | [v1.15](https://kntri.github.io/ToneLab/guide.html#quick-bg) | かんたんモードで背景合成。夜景、海辺、窓辺、独自の背景に対応 |
 | [v1.14](https://kntri.github.io/ToneLab/guide.html#templates) | おすすめの演出14組、自作テンプレート、比較表示の切り替え |
@@ -32,7 +39,7 @@ AAに光と影をつけて、背景や雨、雪を重ねられる無料の編集
 
 ## オフラインで使う
 
-[Releases](https://github.com/KNTRI/ToneLab/releases/latest) の **Jigumi_ToneLab.zip** をすべて展開し、**Guide.html** をPCのChromeかEdgeで開いてください。通常版・プライベート版、操作ガイド、演出設定JSON、作例MLT 11ファイル・計116枚が入っています。
+[Releases](https://github.com/KNTRI/ToneLab/releases/latest) の **Jigumi_ToneLab.zip** をすべて展開し、**Guide.html** をPCのChromeかEdgeで開いてください。通常版・プライベート版、操作ガイド、演出設定JSON、作例MLT 12ファイル・計119枚が入っています。
 
 ## 作業の保存と引き継ぎ
 

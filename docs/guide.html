@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
-<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://kntri.github.io/ToneLab/guide.html"><link rel="icon" href="./assets/logo.svg"><title>トーン研究室　かんたん操作ガイド｜v1.16</title>
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://kntri.github.io/ToneLab/guide.html"><link rel="icon" href="./assets/logo.svg"><title>トーン研究室　かんたん操作ガイド｜v1.16.1</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#1d3e37;background:#f8faf7;font:15px/1.8 "Yu Gothic UI",Meiryo,"Noto Sans CJK JP",sans-serif}a{color:#076350;text-underline-offset:3px}header{background:#113c36;color:white}header>div,main,footer{width:min(1080px,92vw);margin:auto}header>div,nav,.pair{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header>div{min-height:64px;padding:8px 0}header strong{font-size:17px}header strong::before{content:"";display:inline-block;width:18px;height:18px;margin-right:9px;border-radius:50%;vertical-align:-2px;background:repeating-linear-gradient(-56deg,#88d7b8 0 2px,transparent 2px 4px),linear-gradient(-45deg,#88d7b8 50%,transparent 51%)}header span{font-size:12px;color:#b1e7d2}header a{margin-left:auto;border:1px solid #87b7a9;padding:4px 13px;color:white;border-radius:7px;text-decoration:none;font-size:13px}nav{padding:15px 0;gap:5px 24px;font-size:13px;border-bottom:1px solid #cbdfd7}nav a{text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3,p{margin:0}h1,h2{line-height:1.45;letter-spacing:.02em}h1{font-size:clamp(27px,3.5vw,43px);margin:4px 0 14px;color:#123c34}h2{font-size:24px;margin:4px 0 18px}h3{font-size:16px;color:#115648;margin:14px 0 4px}small{color:#0d765c;font-weight:bold;letter-spacing:.14em}section{border-bottom:1px solid #cbdcd3;padding:34px 0}.hero,.cols{display:grid;grid-template-columns:1fr 1.16fr;gap:32px;align-items:center}.hero img{width:100%;border-radius:10px;display:block;box-shadow:0 6px 24px #18403316}figure{margin:0}figcaption{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;margin-top:12px;color:#49675f}label{display:inline-flex;cursor:pointer;align-items:center;gap:6px;color:#005f49;padding:4px 8px;border:1px solid #94c9b6;border-radius:8px;background:#fff}label input{accent-color:#00765a}#toggle{position:absolute;opacity:0;width:1px;height:1px}.still,#toggle:checked~.anim,#toggle:checked~figcaption .off,#toggle:not(:checked)~figcaption .on{display:none}#toggle:checked~.still{display:block}#toggle:focus-visible~figcaption label{outline:2px solid #0a8968}ol{padding-left:1.7em;margin:18px 0 0}li{padding-left:3px;margin:10px 0}li::marker{color:#097260;font-weight:700}b{color:#095448}.cols{grid-template-columns:1fr 1fr;align-items:start}.cols h3:first-child{margin-top:0}.hint{margin:20px 0 0;border-left:4px solid #e7ab45;padding:9px 15px;color:#5e430f;background:#fff4df}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:12px;vertical-align:top;border-bottom:1px solid #dce7df}th{font-weight:600;color:#1c594b}thead{background:#e7f1eb}tbody th{width:22%}code,kbd{font:14px/1.5 monospace;padding:1px 4px;color:#0b5141;border:1px solid #c6d8ce;border-radius:4px;background:#fff}.lamp{color:#a55205}footer{padding:24px 0 36px;font-size:13px}p+p{margin-top:9px}
 @media(max-width:790px){.hero,.cols{grid-template-columns:1fr;gap:22px}.hero{padding-top:20px}section{padding:24px 0}h2{font-size:21px}nav{gap:6px 16px}header strong{font-size:14px}header a{font-size:12px;padding:5px 8px}header>div{gap:8px;min-height:52px}th,td{padding:10px 5px}tbody th{width:29%}figure{max-width:540px}}
@@ -10,7 +10,7 @@
 [id]{scroll-margin-top:1.2rem}header a.home{margin:0;padding:0;border:0;font-size:inherit;text-decoration:none}nav a:first-child{font-weight:bold}section{overflow-wrap:anywhere}section p{margin-block:.7em}figure figcaption{line-height:1.6}body{overflow-wrap:break-word}main>*{min-width:0}.cols>*{min-width:0}.examples{padding:12px 18px;background:#e8f4ee;border-radius:8px}img{max-width:100%}th,td{overflow-wrap:anywhere}a:focus-visible{outline:3px solid #1075b2;outline-offset:3px}#scene h3{margin-top:24px}
 @media(max-width:580px){header>div{gap:6px}header strong{font-size:13px}header span{font-size:11px}header a{padding:5px 6px;font-size:11px}header strong::before{width:12px;height:12px;margin-right:5px}main,header>div{width:92vw}nav a{font-size:12px}.cols,.hero{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
-<header><div><a class="home" href="./"><strong>字組　トーン研究室</strong></a><span>v1.16</span><a href="./app/">編集画面を開く ↗</a></div></header>
+<header><div><a class="home" href="./"><strong>字組　トーン研究室</strong></a><span>v1.16.1</span><a href="./app/">編集画面を開く ↗</a></div></header>
 <main id="top">
 <nav><a href="./#release">版ごとの解説</a><a href="#tabs">4つのタブ</a><a href="#quick-bg">かんたん背景合成</a><a href="#templates">演出テンプレート</a><a href="#scene">背景合成と比較</a><a href="#effects">演出と光の逆算</a><a href="#start">基本操作</a><a href="#light">光と柄</a><a href="#book">原稿と部分編集</a><a href="#post">投稿チェック</a><a href="#save">保存と復元</a><a href="./app/?private=1">プライベート版 ↗</a></nav>
 <section class="hero" id="start">
@@ -25,7 +25,7 @@
 <figure><input type="checkbox" id="toggle" aria-label="操作例の動画と静止画を切り替える"><img class="anim" alt="黄色の光と緑の柄を順にドラッグして、影とつやを動かす操作例" src="./assets/drag.gif"><img class="still" alt="斜線とつやの作例。左に原稿、右に柄と明るさの設定" src="./assets/poster.png"><figcaption><span>旧版での操作例　／　5秒</span><label for="toggle"><span class="off">静止画にする</span><span class="on">動きを見る</span></label></figcaption></figure>
 </section>
 <section id="tabs">
-<small>v1.16　／　かんたんモード</small><h2>演出を残したまま、柄や光を変える</h2>
+<small>v1.16.1　／　かんたんモード</small><h2>演出を残したまま、柄や光を変える</h2>
 <p>例として「テンプレート調整」で「夕立の帰り道」を選びます。上の4つのタブはいつでも押せます。雨を残して手前のAAを変えるには「柄・光源」を開きます。</p>
 <figure><img loading="lazy" src="./assets/tone116.png" style="display:block;width:100%;height:auto" alt="夕立の帰り道を適用したまま、柄・光源で毛束とつやを選んだ星見ねこ"><figcaption>黄色の光と緑の柄は手前のAA用です。緑の点が付いたタブの設定は、別のタブでも有効です。</figcaption></figure>
 <table><thead><tr><th>タブ</th><th>調整できること</th></tr></thead><tbody>
@@ -37,7 +37,7 @@
 <p class="hint">雨や光の設定を別のAAにも使うときは「テンプレートに保存」。トーンや背景を含めて続きから作業するときは「作業履歴」→「今のJSON」を選びます。</p>
 </section>
 <section id="quick-bg">
-<small>v1.16　／　かんたんモード</small><h2>背景を選んで、手前のAAを動かす</h2>
+<small>v1.16.1　／　かんたんモード</small><h2>背景を選んで、手前のAAを動かす</h2>
 <div class="cols"><div><h3>海辺に星見ねこを置く</h3>
 <ol><li>「背景合成」で<b>海辺</b>を押します。夜景や窓辺も、押すだけで切り替わります。</li>
 <li>「作業後」の絵をドラッグします。緑の点線が手前の範囲です。左寄せ・中央・右寄せも使えます。動かせないときは「余白」を増やします。</li>
@@ -46,11 +46,14 @@
 <p>「背景AAを貼る」か「ファイルから」で読み込みます。MLTからは背景にする1枚を選びます。</p>
 <p>服や顔に背景が透けるときは「位置と重なりの調整」で<b>輪郭の間を覆う</b>を試してください。手前のAAを横に並べて比べたいときは「同時表示」を選びます。</p>
 <p>背景を隠して見比べるときは「背景を表示」のチェックを外します。消したいときは「背景を外す」を押します。</p></div></div>
-<figure><img loading="lazy" src="./assets/coast116.png" style="display:block;width:100%;height:auto" alt="かんたんモードの背景合成。左は星見ねこの元原稿、右は海辺と合成した作業後のAA。右端に背景と配置の設定。"><figcaption>星見ねこに海辺を重ねた画面。緑の点線は投稿用の本文に入りません。</figcaption></figure>
+<figure><img loading="lazy" src="./assets/coast116.png?v=1161" style="display:block;width:100%;height:auto" alt="かんたんモードの背景合成。左は星見ねこの元原稿、右は海辺と合成した作業後のAA。下段は夜景、海辺、窓辺の見本。"><figcaption>手すりの横棒と支柱が交わる位置を、手前のAAの左右で見比べてください。</figcaption></figure>
+<h3>旧版の背景を差し替える</h3>
+<p>以前の作業には保存時の背景が残ります。かんたんモードの「背景合成」で同じ背景を選び直すと、手前の位置を保ったまま修正版に交換できます。詳細モードでは「背景合成」の背景欄を開き、「夜景を使う」→「反映する」で夜景を差し替えられます。</p>
+<p><a href="./assets/Backgrounds1161.mlt" download>背景3枚のMLTを保存</a>　夜景・海辺・窓辺の順に収録しています。手元で描いたAAや読み込んだ背景は自動では変更しません。</p>
 <p class="hint">「作業履歴」の「今のJSON」には、表示を切った背景も入ります。背景を含めずに渡したい場合は、先に「背景を外す」を押してください。</p>
 </section>
 <section id="templates">
-<small>v1.16　／　かんたんモード</small><h2>場面と特殊効果をまとめて選ぶ</h2>
+<small>v1.16.1　／　かんたんモード</small><h2>場面と特殊効果をまとめて選ぶ</h2>
 <div class="cols"><div><h3>手元のAAで試す</h3><ol>
 <li>「AAを貼る」で原稿を開き、<b>テンプレート</b>から「夕立の帰り道」を選びます。原稿の上に夕暮れの光と斜めの雨が加わります。</li>
 <li>「テンプレート調整」で黄色の光を動かします。効果の強さを下げると雨が減ります。</li>
@@ -62,8 +65,8 @@
 <details open><summary>おすすめ14組と使いどころ</summary><table><thead><tr><th>名前</th><th>場面と効果</th><th>使いどころ</th></tr></thead><tbody><tr><th>夕立の帰り道</th><td>夕暮れ ＋ 雨</td><td>低い窓の光と斜めの雨。光源を左右に振ると夕日が動きます。</td></tr><tr><th>初雪の記憶</th><td>回想 ＋ 雪</td><td>淡い光に小さな雪を重ね、少し遠い記憶のように。</td></tr><tr><th>木洩れ日の午後</th><td>夕暮れ ＋ 粉塵</td><td>木漏れ日に舞う細かな光。髪の片側や肩に光を置いてみてください。</td></tr><tr><th>茜色の水辺</th><td>夕暮れ ＋ 水面</td><td>水面の反射を下半分に散らし、斜めの光を残します。</td></tr><tr><th>静かな深海</th><td>回想 ＋ 水中</td><td>頭上から差す光と泡。光源を上に寄せると奥行きが出ます。</td></tr><tr><th>光の降る朝</th><td>神々しさ ＋ 粉塵</td><td>上から降り注ぐ光と粉塵を重ね、柔らかな逆光を作ります。</td></tr><tr><th>覚醒の一瞬</th><td>覚醒 ＋ 集中線</td><td>目元を残した逆光と集中線。光を視線の先へ動かせます。</td></tr><tr><th>疾走</th><td>覚醒 ＋ 速度線</td><td>横に走る線と鋭い逆光で、動き出す一瞬を作ります。</td></tr><tr><th>火の粉の中で</th><td>黒幕登場 ＋ 火の粉</td><td>顔の上を落とし、下からの光に火の粉を重ねます。</td></tr><tr><th>煙の向こう</th><td>正体不明 ＋ 煙</td><td>暗い輪郭の周りに煙を流します。横位置で煙の中心も動きます。</td></tr><tr><th>止まない雨</th><td>絶望 ＋ 雨</td><td>目に落ちる影と縦の雨。目の高さを合わせると表情が際立ちます。</td></tr><tr><th>霧の中の気配</th><td>ホラー ＋ 霧</td><td>下からの細い光と霧。ホラーの登場場面に。</td></tr><tr><th>途切れた通信</th><td>絶望 ＋ ノイズ</td><td>深い目元の影に横方向のノイズを混ぜます。</td></tr><tr><th>光に還る</th><td>神々しさ ＋ 粒子化</td><td>輪郭も文字の粒に変わります。セリフがある場合は効果の範囲を調整してください。</td></tr></tbody></table><p><a href="./assets/Templates116.mlt" download>Templates116.mlt</a> には、星見ねこで試した完成AAがこの順番で入っています。</p></details>
 </section>
 <section id="scene">
-<small>v1.16　／　詳細モード</small><h2>元のAAを見ながら背景を重ねる</h2>
-<p class="examples">すぐに試せる作例を保存できます。詳細モードで「演出」→「読込」を押し、保存したJSONを選んでください。<br><a href="./assets/Scene112_ThreeLayers.json" download>猫と雪だるまの3層合成</a>　<a href="./assets/Scene112.json" download>雪の夜景</a></p>
+<small>v1.16.1　／　詳細モード</small><h2>元のAAを見ながら背景を重ねる</h2>
+<p class="examples">すぐに試せる作例を保存できます。詳細モードで「演出」→「読込」を押し、保存したJSONを選んでください。<br><a href="./assets/Scene112_ThreeLayers.json?v=1161" download>猫と雪だるまの3層合成</a>　<a href="./assets/Scene112.json?v=1161" download>雪の夜景</a></p>
 <p>かんたんモードを開くと、作業前の原稿と作業後の絵が並びます。操作するのは「作業後」の絵です。左右または上下の仕切りのマークで並びを変えられます。比較プレビューを「表示なし」にすると作業後だけを広く表示します。「同時表示」で戻れます。</p>
 <p>「詳細モードで合成を続ける」を押すと、今の仕上がり、背景、手前の位置を引き継ぎます。詳細モード上部の「背景合成」「演出」からも開けます。原稿の選択欄で「かんたんの続き」と「焼き付け後のAA」を切り替えられます。</p>
 <p>奥の人物を追加したり、接地影や照り返しを調整できます。重ねた素材と照明の設定を残すには、詳細モードの演出画面で「作業保存」を使います。</p>
@@ -76,7 +79,7 @@
 <li>比較元を「照明・効果なし」にすると、同じ配置のまま、照明と効果の違いが分かります。「光と影」では接地影・投影・照り返し・奥の霞を調整できます。</li></ol>
 <p>配布版の作例を再現するときは「読込」から <b>Scene112_ThreeLayers.json</b> を選びます。作例は雪の効果と容量設定も含んでいます。</p>
 <p>AA合成研究室 v0.4 の合成エンジンが、人物や顔まわりの文字位置を優先して空白を調整します。PCでは「配置時の最大補正」にポインターを置くと、範囲別の横ズレを確認できます。</p></div>
-<figure><a href="./assets/Scene112_ThreeLayers.png"><img loading="lazy" src="./assets/Scene112_ThreeLayers.png" style="width:100%;height:auto" alt="雪の夜景の手前に猫、その奥に雪だるまを配置したAA"></a><figcaption>3層の作例。完成した本文はZIP版の Scene112_ThreeLayers.mlt に収録。</figcaption></figure></div>
+<figure><a href="./assets/Scene112_ThreeLayers.png?v=1161"><img loading="lazy" src="./assets/Scene112_ThreeLayers.png?v=1161" style="width:100%;height:auto" alt="雪の夜景の手前に猫、その奥に雪だるまを配置したAA"></a><figcaption>3層の作例。完成した本文はZIP版の Scene112_ThreeLayers.mlt に収録。</figcaption></figure></div>
 <h3>自分のAAで合成する</h3>
 <p>「背景」または「奥の人物」を押してAAを1枚貼ります。入力中も2枚を確認できます。「反映する」で確定し、「キャンセル」で元の配置に戻ります。貼った素材は絵を押して差し替えたり、「外す」で取り除いたりできます。</p>
 <p>「余白」を広げると、移動できる範囲が広がります。細かい調整には「位置の微調整」を使います。左右の矢印で合成タブ内の変更を30件まで戻してやり直せます。別のタブへの移動や作業の読み込みで履歴はリセットされます。配置を残すときは「作業保存」を使ってください。</p>
@@ -95,7 +98,7 @@
 <li>「背景合成」で「手前」を選び、猫を横に動かします。「光源」を選んで反対側に光を移します。細い線を残すなら「場面」→「光の形・角度・反射」で線のかすれを下げます。</li>
 <li>「特殊効果」で雪を雨に変更します。仕上がりを原寸で確認し、必要な場合は「容量調整」を使います。</li></ol>
 <p>拡大中はガイドをオフにすると、ドラッグ操作を止めてスクロールできます。</p></div>
-<figure><a href="./assets/Scene112.png"><img loading="lazy" src="./assets/Scene112.png" style="width:100%;height:auto" alt="夕暮れの光と雪を夜景と猫に重ねた作例"></a><figcaption>作例の画像を押すと拡大できます。</figcaption></figure></div>
+<figure><a href="./assets/Scene112.png?v=1161"><img loading="lazy" src="./assets/Scene112.png?v=1161" style="width:100%;height:auto" alt="夕暮れの光と雪を夜景と猫に重ねた作例"></a><figcaption>作例の画像を押すと拡大できます。</figcaption></figure></div>
 <div class="cols"><div><h3>明暗を描いて照明を探す</h3>
 <ol><li>「光を逆算」で、明るくしたい所を黄色、暗くしたい所を青、変えたくない所を緑で塗ります。片方の明暗だけでも計算できます。</li>
 <li>「描いた範囲から逆算」で最大3案を比較します。選んだ照明は「場面」で微調整できます。</li>
@@ -108,7 +111,7 @@
 <tr><th>保存と再開</th><td>「作業保存」で演出用JSONを書き出し、次回「演出」の「読込」で開きます。通常の作業履歴とは別に保存します。JSONには原稿、背景、奥の人物と設定が入ります。</td></tr>
 <tr><th>投下前の確認</th><td>「容量調整」で文字コードと上限を選択。「削減前」と「仕上がり」で比較してください。上限を超えたときは不足量を表示します。TXTは常にUTF-8です。</td></tr>
 <tr><th>戻って手直し</th><td>「別の原稿にする」で、選択中の仕上がりをかんたんモードの原稿一覧へ追加します。演出を再調整する予定があれば、先に「作業保存」を使ってください。</td></tr>
-<tr><th>48枚の見本</th><td>かんたんモードの「AAを貼る」から <a download href="./assets/Scene112.mlt">Scene112.mlt</a> を読み込めます。<a href="./assets/Scene112.txt">見本の番号と内容</a>も収録しています。</td></tr>
+<tr><th>48枚の見本</th><td>かんたんモードの「AAを貼る」から <a download href="./assets/Scene112.mlt?v=1161">Scene112.mlt</a> を読み込めます。<a href="./assets/Scene112.txt">見本の番号と内容</a>も収録しています。</td></tr>
 </tbody></table></section>
 <section id="light"><small>01　／　照明</small><h2>光と柄を使い分ける</h2>
 <div class="cols"><div><h3>柄の位置や濃さを合わせる</h3><p>基本の <code>.:;</code> は淡い陰影に、毛束の <code>:i:i</code> は髪の地色に向きます。「その他パターン」からも選べます。柄を動かしても位置が分かりにくいときは「斜線」や「つや」で試してください。</p>
@@ -129,5 +132,5 @@
 <tr><th>投稿先の上限</th><td>必要なら幅、行数、合計バイト数を入力します。改行は CRLF として数えます。掲示板ごとのタグ変換や追加文字は含みません。「解除」で指定を消せます。</td></tr>
 </tbody></table></section>
 <section id="save"><small>04　／　保存と復元</small><h2>続きから編集するには</h2><div class="cols"><div><h3>編集を続けたい</h3><p>「作業履歴」→「今のJSON」で保存し、「作業履歴」→「読込」でファイルを選び、「選んだ版に戻る」を押します。原稿や設定を含むため、未公開の作業JSONの共有には注意してください。</p></div><div><h3>完成したAAを使いたい</h3><p>「本文」→「TXT保存」で仕上がりを保存します。クリップボードが使えないときは、選択された本文を長押しするか <kbd>Ctrl</kbd> ＋ <kbd>C</kbd> でコピーします。TXTには再編集用の光源や面の設定は入りません。</p></div></div>
-<h3>旧版から移す</h3><p>別ファイルの旧版から移すときは、旧版で作業をJSONに保存してから新しい版で読み込んでください。v0.99.5 以前や RC1 から移すときは、「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.16で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。</p><p>かんたんモードの作業JSONには編集中の1枚が入ります。原稿集全体は元のMLTとプロファイルJSONも残してください。</p><p class="hint">共用PCや未公開原稿にはプライベート版を使用してください。プライベート版では作業の途中や終了前に手動でJSONを保存します。</p></section>
-</main><footer><a href="./">公式サイト</a>　 <a href="./app/">ブラウザで使う</a>　 <a href="#top">先頭に戻る ↑</a>　　トーン研究室　v1.16　／　2026年12月29日</footer></body></html>
+<h3>旧版から移す</h3><p>別ファイルの旧版から移すときは、旧版で作業をJSONに保存してから新しい版で読み込んでください。v0.99.5 以前や RC1 から移すときは、「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.16.1で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。</p><p>かんたんモードの作業JSONには編集中の1枚が入ります。原稿集全体は元のMLTとプロファイルJSONも残してください。</p><p class="hint">共用PCや未公開原稿にはプライベート版を使用してください。プライベート版では作業の途中や終了前に手動でJSONを保存します。</p></section>
+</main><footer><a href="./">公式サイト</a>　 <a href="./app/">ブラウザで使う</a>　 <a href="#top">先頭に戻る ↑</a>　　トーン研究室　v1.16.1　／　2026年12月29日</footer></body></html>

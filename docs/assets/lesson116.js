@@ -12,12 +12,12 @@
    b.setAttribute('aria-controls',root.id);
    if(!i)b.setAttribute('aria-current','step');
    b.addEventListener('click',()=>{
-     const src='./assets/'+link.dataset.shot+'116.png';
+     const src='./assets/'+link.dataset.shot+'116.png'+(link.dataset.shot==='bg'?'?v=1161':'');
      const help=b.querySelector('small').textContent;
      for(const other of buttons)other.removeAttribute('aria-current');
      b.setAttribute('aria-current','step');
      image.src=src;
-     image.alt=b.querySelector('b').textContent+'の画面。'+help;
+     image.alt=link.dataset.shot==='bg'?'星見ねこに海辺と夕立の帰り道を重ねた作業前後の比較と、夜景・海辺・窓辺の見本':b.querySelector('b').textContent+'の画面。'+help;
      for(const a of links)a.href=src;
      title.textContent=b.querySelector('span').textContent+'　'+b.querySelector('b').textContent;
      title.dataset.help=help;

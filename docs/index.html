@@ -7,14 +7,14 @@
 <meta name="theme-color" content="#fbfaf4">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 
-<title>字組 トーン研究室 v1.16｜AAに光と影をつける無料ツール</title>
-<meta name="description" content="AAに背景や光、雨や雪を重ねて、文字のままコピーできる無料ツール。v1.00からv1.16までの機能解説、操作ガイド、ブラウザ版とオフライン版を公開しています。">
+<title>字組 トーン研究室 v1.16.1｜AAに光と影をつける無料ツール</title>
+<meta name="description" content="AAに背景や光、雨や雪を重ねて、文字のままコピーできる無料ツール。v1.00からv1.16.1までの機能解説、操作ガイド、ブラウザ版とオフライン版を公開しています。">
 <link rel="canonical" href="https://kntri.github.io/ToneLab/">
 <meta property="og:url" content="https://kntri.github.io/ToneLab/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="字組 トーン研究室">
-<meta property="og:title" content="字組 トーン研究室 v1.16｜AAに光と影、背景と雨を重ねよう">
+<meta property="og:title" content="字組 トーン研究室 v1.16.1｜AAに光と影、背景と雨を重ねよう">
 <meta property="og:description" content="背景合成と14組の演出テンプレートを追加。雨や雪を残したまま、柄と光をドラッグで調整できます。">
 <meta property="og:image" content="https://kntri.github.io/ToneLab/assets/cover.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <script defer src="./assets/sample.js"></script>
 <link rel="stylesheet" href="./assets/changes116.css">
 <script defer src="./assets/desk.js"></script>
-<script defer src="./assets/lesson116.js"></script>
+<script defer src="./assets/lesson116.js?v=1161"></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -49,7 +49,7 @@
  <section class="intro" aria-label="字組 トーン研究室">
   <div class="wrap hero">
    <div class="lead">
-    <div class="kicker"><span>v1.16</span>正式版<a href="#features">4つのタブを見る ↓</a></div>
+    <div class="kicker"><span>v1.16.1</span>正式版<a href="#v1161">背景の修正内容 ↓</a></div>
     <h1>いつものAAに、<br><em>光<svg viewBox="0 0 80 75" aria-hidden="true"><path d="M9 42 1 40M16 29 5 20M26 20 22 7"/></svg></em>と<em>影</em>を。</h1>
     <p>光と柄をドラッグ。背景に雨や雪を重ねても、<br>完成したAAは文字のままスレに貼れます。</p>
     <div class="actions">
@@ -87,7 +87,7 @@
  </section>
  <section id="features" aria-labelledby="feature-head">
   <div class="wrap section">
-   <div class="feature-head"><div><p class="eyebrow">v1.16　かんたんモード</p>
+   <div class="feature-head"><div><p class="eyebrow">v1.16.1　かんたんモード</p>
     <h2 id="feature-head">雨を残して、毛並みを変える。</h2></div><a class="textlink" href="#release">v1.00からの変更点 ↓</a>
    </div>
    <p class="feature-intro">「夕立の帰り道」を選んだあとも、猫の柄や光を調整できます。4つのタブを行き来して、同じAAに背景と演出を重ねてみましょう。</p>
@@ -97,7 +97,7 @@
       <a href="./guide.html#templates" data-shot="scene" aria-current="step"><span>01</span><b>テンプレート調整</b><small>夕暮れの光と斜めの雨を重ねます。「効果の強さ」で雨の量を調整。</small></a>
       <a href="./guide.html#tabs" data-shot="tone"><span>02</span><b>柄・光源</b><small>「毛束 × つや」を選び、緑の印をドラッグ。光沢の帯を猫の耳に合わせます。</small></a>
       <a href="./guide.html#light" data-shot="light"><span>03</span><b>光と影</b><small>手前の猫だけを照らします。線が消えすぎたら「線を保護」を押します。</small></a>
-      <a href="./guide.html#quick-bg" data-shot="bg"><span>04</span><b>背景合成</b><small>「海辺」を選び、猫をドラッグして配置。自分で描いた背景も使えます。</small></a>
+      <a href="./guide.html#quick-bg" data-shot="bg"><span>04</span><b>背景合成</b><small>「海辺」を選び、猫をドラッグして配置。雨の向こうの手すりもまっすぐ揃います。</small></a>
      </div>
      <a class="textlink" href="./guide.html#tabs">4つのタブの使い方 <svg aria-hidden="true"><use href="#arr"/></svg></a>
     </div>
@@ -130,8 +130,9 @@
  <section id="faq" class="wrap section split">
   <h2>よくある質問</h2>
   <div>
-   <details><summary>ブラウザ版とZIP版の違いは？</summary><p>編集機能は同じです。ブラウザ版はサイトからすぐに使えます。ZIP版は展開後、同梱のHTMLを開くとオフラインでも使えます。通常版とプライベート版、操作ガイド、MLT作例11ファイル・計116枚を収録しています。</p></details>
-   <details><summary>旧版の続きから編集するには？</summary><p>同じブラウザで公式サイトの通常版を使う場合、v1.00 の作業履歴や設定はそのまま使えます。v0.99.5 以前や RC1 から移すときは、「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.16で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。原稿集は元のMLT、目視記録はプロファイルJSONも残してください。</p></details>
+   <details><summary>ブラウザ版とZIP版の違いは？</summary><p>編集機能は同じです。ブラウザ版はサイトからすぐに使えます。ZIP版は展開後、同梱のHTMLを開くとオフラインでも使えます。通常版とプライベート版、操作ガイド、MLT作例12ファイル・計119枚を収録しています。</p></details>
+   <details><summary>以前の作業で背景がずれているときは？</summary><p>以前の作業には保存時の背景が残ります。かんたんモードの「背景合成」で同じ背景を選び直すと、手前の位置を保ったまま修正版に交換できます。<a href="./guide.html#quick-bg">差し替え手順を見る</a></p></details>
+   <details><summary>旧版の続きから編集するには？</summary><p>同じブラウザで公式サイトの通常版を使う場合、v1.00 の作業履歴や設定はそのまま使えます。v0.99.5 以前や RC1 から移すときは、「作業履歴」→「旧版から取込」で履歴を選び、「履歴をコピー」→「選んだ版に戻る」を押します。旧版にも元の履歴が残ります。履歴が見つからない場合や別の端末に移す場合は、旧版で「今のJSON」を保存し、v1.16.1で「作業履歴」→「読込」→「選んだ版に戻る」の順に操作します。原稿集は元のMLT、目視記録はプロファイルJSONも残してください。</p></details>
    <details><summary>演出を残したまま柄を直すには？</summary><p>「柄・光源」に移るだけで、そのまま調整できます。「テンプレート調整」で動かす光は場面全体の光です。手前のAAの光は「柄・光源」か「光と影」で動かします。</p></details>
    <details><summary>トーンと背景をまとめて保存するには？</summary><p>かんたんモードでは「作業履歴」→「今のJSON」で、手前のAA、柄、光、演出、背景と配置を保存します。非表示にした背景も含まれるので、共有する前にご確認ください。詳細モードの演出では「作業保存」を使います。</p></details>
    <details><summary>入力したAAはどこに保存されますか？</summary><p>原稿はブラウザ内で処理され、編集ツールから外部へ送信されません。自動保存は初期設定で有効です。共用PCでは「作業履歴」の設定を先に確認してください。</p><p>別のブラウザやZIP版へ移るときは、「作業履歴」から「今のJSON」で保存し、移行先で「読込」を使ってください。</p></details>
@@ -142,9 +143,11 @@
  </section>
  <section id="release" class="wrap section" aria-labelledby="versions">
   <div class="feature-head"><h2 id="versions">v1.00からの機能解説</h2><a class="textlink" href="https://github.com/KNTRI/ToneLab/releases">配布履歴を見る ↗</a></div>
-  <p class="past-intro">v1.01以降に試作した機能を、v1.16にまとめました。手順は最新版の画面に合わせています。</p>
+  <p class="past-intro">最新版の変更点と、各機能の使い方を紹介します。</p>
   <ol class="history" reversed>
-   <li id="v116"><div>v1.16 <span>最新版</span></div><div><h3>演出を残したまま、4つのタブで調整</h3>
+   <li id="v1161"><div>v1.16.1 <span>最新版</span></div><div><h3>夜景・海辺・窓辺の線を揃えました</h3>
+   <p>夜景のビル、海辺の手すり、窓辺の窓枠が行ごとにずれる問題を修正しました。空白と罫線の表示幅に合わせて配置し直し、星見ねこの作例も更新しました。</p><a href="./guide.html#quick-bg">作例と差し替え手順</a>　<a href="./assets/Backgrounds1161.mlt" download>背景だけのMLT 3枚</a></div></li>
+   <li id="v116"><div>v1.16</div><div><h3>演出を残したまま、4つのタブで調整</h3>
    <p>かんたんモードでは、手前のAAと場面全体の光を別々に動かせます。新しく選ぶ演出は「トーンの上に適用」が標準です。旧版で「原稿に適用」を選んでいた場合、手前の柄や光を変えた時点でトーンに重なります。「演出を外す」を押しても、柄、手前の光、背景の位置は残ります。</p><a href="./guide.html#tabs">タブごとの役割</a></div></li>
    <li id="v115"><div>v1.15</div><div><h3>かんたんモードで背景を1枚追加</h3>
    <p>夜景、海辺、窓辺のほか、貼り付けたAAやMLTの1枚を背景にできます。作業後の絵をドラッグして手前の位置を決め、奥にもう1人置きたいときは「詳細モードで合成を続ける」を押します。</p><a href="./guide.html#quick-bg">背景の選び方と配置</a></div></li>
